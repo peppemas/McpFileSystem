@@ -1,0 +1,6 @@
+#ifndef MCPFILESYSTEM_LIBRARY_H
+#define MCPFILESYSTEM_LIBRARY_H
+
+void hello();
+
+#endif // MCPFILESYSTEM_LIBRARY_H
